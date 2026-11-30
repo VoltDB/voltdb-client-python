@@ -949,7 +949,9 @@ class FastSerializer:
                            "Export not enabled for server.",
                            "Server requires use of TLS/SSL.",
                            "Client certificate required for mutual authentication.",
-                           "Client certificate revoked.")
+                           "Client certificate revoked.",
+                           "Account is locked.",
+                           "Account has expired.")
             if status > 0 and status <= len(status_text):
                 reason = status_text[status-1]
             raise RuntimeError(reason)
